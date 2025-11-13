@@ -1,0 +1,34 @@
+[
+    {
+        "text": "html",
+        "status": "done"
+    },
+    {
+        "text": "css",
+        "status": "done"
+    },
+    {
+        "text": "javascript",
+        "status": "in_progress"
+    },
+    {
+        "text": "python",
+        "status": "in_progress"
+    },
+    {
+        "text": "java",
+        "status": "stop"
+    },
+    {
+        "text": "spring boot",
+        "status": "stop"
+    },
+    {
+        "text": "react.js",
+        "status": "in_progress"
+    },
+    {
+        "text": "sql",
+        "status": "done"
+    }
+]
